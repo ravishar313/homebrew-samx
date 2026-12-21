@@ -1,25 +1,25 @@
 class Samx < Formula
   desc "samtools-compatible CLI and library for SAM, BAM, and CRAM"
   homepage "https://github.com/ravishar313/samx"
-  version "0.3.0"
+  version "0.3.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ravishar313/samx/releases/download/v0.3.0/samx-aarch64-apple-darwin.tar.xz"
-      sha256 "ab2bbbf3ad4afe41d0cf6cc2c59baf60a051404ab89530aa0195482b849c5250"
+      url "https://github.com/ravishar313/samx/releases/download/v0.3.1/samx-aarch64-apple-darwin.tar.xz"
+      sha256 "ac632f93db6507a5a48f06ad9dd4522741941467e9fa9c650bef9c4dc78b98a9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ravishar313/samx/releases/download/v0.3.0/samx-x86_64-apple-darwin.tar.xz"
-      sha256 "fb29652dd32398dfa44a8ddc1b117bcbfddf9f4e4d7f4b4c44df048ecfe89daf"
+      url "https://github.com/ravishar313/samx/releases/download/v0.3.1/samx-x86_64-apple-darwin.tar.xz"
+      sha256 "81fc840f638432ca6f39830427c5fbc0370b370e1d54b7fee35be7824012829c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ravishar313/samx/releases/download/v0.3.0/samx-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "31763098ed44e0c2d25a3125903841fe0fe23e2c06e877b4f4fd7b3f6cb6fef2"
+      url "https://github.com/ravishar313/samx/releases/download/v0.3.1/samx-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d57266cbb880b35d4f47e31bef4f59514c3071b01e7a48fdeb4a33ac27cda2e7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ravishar313/samx/releases/download/v0.3.0/samx-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ff4388a2f8ae365909856bc16a9bfa887a8b2686da68a728654ddb3318d0b5f5"
+      url "https://github.com/ravishar313/samx/releases/download/v0.3.1/samx-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "88fb9d4cd0de00a7771dde457c64fd63a2bb75302626fd0ce3504753d0206d97"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
